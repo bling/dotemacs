@@ -14,7 +14,7 @@
   (use-package yasnippet-capf
     :config
     (defun /yasnippet/add-capf ()
-      (add-to-list 'completion-at-point-functions #'yasnippet-capf))
+      (add-hook 'completion-at-point-functions #'yasnippet-capf nil t))
     (add-hook 'prog-mode-hook #'/yasnippet/add-capf)
     (add-hook 'text-mode-hook #'/yasnippet/add-capf)))
 

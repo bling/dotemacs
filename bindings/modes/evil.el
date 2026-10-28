@@ -58,12 +58,6 @@
     ("g b" #'/transients/switch-to-buffer))
 
   (keymap-global-set "C-w" #'evil-window-map)
-  (after 'evil-evilified-state
-    (/bindings/set-keys evil-evilified-state-map
-      ("C-h" #'/bindings/evil/window-or-frame-left)
-      ("C-j" #'/bindings/evil/window-or-frame-down)
-      ("C-k" #'/bindings/evil/window-or-frame-up)
-      ("C-l" #'/bindings/evil/window-or-frame-right)))
   (/bindings/set-keys evil-normal-state-map
     ("C-h" #'/bindings/evil/window-or-frame-left)
     ("C-j" #'/bindings/evil/window-or-frame-down)
